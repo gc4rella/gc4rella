@@ -28,7 +28,8 @@ curl gcarella.me
 ## Things I build
 
 - **[Orchestra](https://github.com/gc4rella/orchestra)**: directs a team of AI coding agents. It plans the work, runs Claude Code and Codex in isolated git worktrees, and tests the result before accepting it. _TypeScript, Bun_
-- **[Quill](https://github.com/gc4rella/quill)**: helps you write a book with Claude Code or Codex, chapter by chapter, and exports LaTeX or Markdown. _Python_
+- **[Quill](https://github.com/gc4rella/quill)**: helps you write a book with Claude Code or Codex, chapter by chapter, and exports LaTeX or Markdown. _Claude Code plugin, Codex skill_
+- **[AgentMD Forge](https://github.com/gc4rella/agentmd-forge)**: a skill that helps coding agents write a clear `AGENTS.md`, using commands and rules verified in the repository. _Agent skill, Python_
 - **[DJApp](https://github.com/gc4rella/dj-app)**: a two-deck DJ mixer for iPhone, iPad and Mac, with its own real-time audio engine. _Swift, SwiftUI_
 - **[Smart Scan](https://github.com/gc4rella/scannex)**: scans on a Mac and uploads the PDFs straight to a Google Drive folder. _Swift, SwiftUI_
 - **[Open Baton](https://github.com/openbaton/NFVO)**: orchestrates virtualized network functions for telecom operators. I cofounded it at Fraunhofer FOKUS, and it launched in 2015. _Java, Spring_
