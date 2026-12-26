@@ -1,66 +1,50 @@
+<p align="center">
+  <a href="https://gcarella.me"><img src="https://gcarella.me/avatar.webp" width="140" alt="Portrait of Giuseppe Carella" /></a>
+</p>
+
 <h1 align="center">Giuseppe Carella</h1>
 
 <p align="center">
-  <strong>VP of Software Engineering • Cloud-Native Platforms • IoT & Telecom</strong>
+  <strong>Senior engineering leader in Berlin</strong><br />
+  Hands-on leadership for the age of AI.
 </p>
 
 <p align="center">
-  Hands-on engineering leader building resilient platforms, scaling strong teams, and applying AI in practical ways.
+  <a href="https://gcarella.me">Website</a> ·
+  <a href="https://gcarella.me/giuseppe-carella-cv.pdf">CV (PDF)</a> ·
+  <a href="https://www.linkedin.com/in/gcarella">LinkedIn</a> ·
+  <a href="https://digitalawakeningbook.com/">Book</a> ·
+  <a href="mailto:hi@gcarella.me">hi@gcarella.me</a>
 </p>
 
-<p align="center">
-  <a href="https://giuseppecarella.com">
-    <img alt="Website" src="https://img.shields.io/badge/Website-giuseppecarella.com-111827?style=flat-square" />
-  </a>
-  <a href="https://www.linkedin.com/in/gcarella">
-    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-gcarella-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/gc4rella">
-    <img alt="GitHub" src="https://img.shields.io/badge/GitHub-gc4rella-181717?style=flat-square&logo=github&logoColor=white" />
-  </a>
-  <img alt="Based in Berlin" src="https://img.shields.io/badge/Based%20in-Berlin%2C%20Germany-15803D?style=flat-square" />
-</p>
+I set the strategy, then stay close enough to the code to make it real. I scale teams up when the business needs reach and scale them in when it needs focus, and I still write apps, at work and in my free time. My background is in cloud platforms, IoT connectivity and telecom.
 
-## About me
+You can also read my CV in your terminal:
 
-I lead engineering organizations with a background spanning cloud-native systems, telecommunications, IoT connectivity, distributed platforms, and applied AI. I like working where strategy, architecture, operational excellence, and execution all meet.
+```sh
+curl gcarella.me
+```
 
-Today I lead software engineering at KORE Wireless, focusing on engineering excellence, platform resilience, organizational development, and AI-assisted development workflows.
+## Things I build
 
-## What I work on
+- **[Orchestra](https://github.com/gc4rella/orchestra)**: directs a team of AI coding agents. It plans the work, runs Claude Code and Codex in isolated git worktrees, and tests the result before accepting it. _TypeScript, Bun_
+- **[Quill](https://github.com/gc4rella/quill)**: helps you write a book with Claude Code or Codex, chapter by chapter, and exports LaTeX or Markdown. _Python_
+- **[DJApp](https://github.com/gc4rella/dj-app)**: a two-deck DJ mixer for iPhone, iPad and Mac, with its own real-time audio engine. _Swift, SwiftUI_
+- **[Smart Scan](https://github.com/gc4rella/scannex)**: scans on a Mac and uploads the PDFs straight to a Google Drive folder. _Swift, SwiftUI_
+- **[Open Baton](https://github.com/openbaton/NFVO)**: orchestrates virtualized network functions for telecom operators. I cofounded it at Fraunhofer FOKUS, and it launched in 2015. _Java, Spring_
 
-- Scaling engineering organizations without losing technical depth
-- Building reliable cloud platforms with strong observability and delivery practices
-- Leading product and platform transitions in complex telecom and IoT environments
-- Applying AI tools to improve developer productivity and engineering quality
+## Work that made a difference
 
-## Selected highlights
+- **Teams:** scaled from 3 people to an organization of more than 100, then made it leaner as priorities changed.
+- **Reliability:** took platform availability from roughly 90% to 99.999% and cut false alerts by 90%.
+- **AI:** set the engineering AI strategy with our architects. The first rollout raised productivity by up to 30%.
+- **Products:** led Twilio Super SIM from idea to production.
+- **Transitions:** led the move of Twilio IoT into KORE, finished two months before the contractual deadline.
 
-- Scaled engineering teams from 3 to 100+ people across multiple leadership roles
-- Helped teams improve platform availability from 90% to 99.999%
-- Led critical Twilio IoT to KORE transition work, completed 2 months ahead of contractual deadlines
-- Launched products such as Twilio Super SIM from concept to production
-- Co-founded the OpenBaton open-source project
-- Contributed to ETSI and IETF initiatives and published 30+ peer-reviewed papers
+The full story, role by role, is on [gcarella.me](https://gcarella.me).
 
-## Focus areas
+## Writing and research
 
-`Engineering Leadership` `Cloud Architecture` `Distributed Systems` `IoT Connectivity` `Telecommunications` `Microservices` `Observability` `CI/CD` `Developer Experience` `AI-Assisted Development`
-
-## Career snapshot
-
-- Vice President of Software Engineering, KORE Wireless
-- Director of Software Engineering, KORE Wireless
-- Senior Engineering Manager, Twilio
-- Engineering Manager, Twilio and Core Network Dynamics
-- Team Tech Lead, Fraunhofer FOKUS and TU Berlin
-
-## Education
-
-- PhD in Computer Engineering, Technische Universitat Berlin
-- MSc in Engineering of Computer Science, Universita di Bologna
-- Bachelor in Engineering of Computer Science, Universita di Bologna
-
-## Connect
-
-If you are working on engineering leadership, cloud platforms, telecom infrastructure, or practical AI adoption in software teams, reach out via [LinkedIn](https://www.linkedin.com/in/gcarella) or visit [giuseppecarella.com](https://giuseppecarella.com).
+- **[Digital Awakening](https://digitalawakeningbook.com/)**, my book for executives and for product and engineering leaders, on how to transform a business now that AI agents make building software cheap. [Contact me](mailto:hi@gcarella.me) for a copy.
+- **Around 30 peer-reviewed papers** on NFV, SDN, cloud computing and 5G, listed on [Google Scholar](https://scholar.google.com/citations?user=KXpfYXcAAAAJ) and [DBLP](https://dblp.org/pers/c/Carella:Giuseppe).
+- **[PhD thesis](https://doi.org/10.14279/depositonce-6767)** at TU Berlin on orchestrating software-based networks, awarded magna cum laude.
